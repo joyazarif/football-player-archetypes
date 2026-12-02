@@ -85,14 +85,10 @@ The Silhouette Score was higher for `K = 2` (0.2271) than for `K = 3` (0.2111). 
 
 ```text
 football-player-archetypes/
-├── data/
-│   └── README.md
 ├── notebooks/
 │   └── Fussballspieler_ML_Alle_Phase.ipynb
 ├── outputs/
 │   └── (generated CSV files and figures)
-├── poster/
-│   └── Fussballspieler_Profile_Poster_A1.pdf
 ├── .gitignore
 ├── requirements.txt
 └── README.md
