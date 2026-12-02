@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data and generated outputs
+# Keep data/README.md tracked, but do not upload the dataset by default.
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# Generated outputs can be reproduced by running the notebook.
+outputs/*
+!outputs/.gitkeep
+
+# Temporary files
+*.log
